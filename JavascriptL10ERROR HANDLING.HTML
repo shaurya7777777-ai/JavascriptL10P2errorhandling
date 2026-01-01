@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>error handling</title>
+    </head>
+    <body>
+        <p id="error"style = "font-weight:bold; color: red;"></p>
+        <script>
+try{
+    codingal()
+}catch(err){
+    document.getElementById("error").innerHTML = err.message
+}
+        </script>
+    </body>
+</html>
